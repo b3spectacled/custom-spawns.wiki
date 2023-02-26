@@ -30,4 +30,4 @@ Underwater mobs including squids and dolphins.
 
 ### `MISC`
 
-Non-mob entities chest boats, activated TNT, etc. Does not naturally spawn.
+Non-mob entities including chest boats, activated TNT, etc. Does not naturally spawn.
