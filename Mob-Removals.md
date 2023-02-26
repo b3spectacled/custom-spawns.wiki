@@ -1,1 +1,39 @@
-TODO
+Options specifying the rules for removing a mob from a biome or set of biomes via tags.
+
+## Options
+
+### `biomeId`
+
+Specify the fully-qualifed biome identifier. See [here](https://minecraft.fandom.com/wiki/Biome/ID) for a list of vanilla biome ids.
+
+Should be empty if using `biomeTag` instead.
+
+### `biomeTag`
+
+Specify the fully-qualifed biome tag identifier. See [here](https://minecraft.fandom.com/wiki/Tag#Biomes) for a list of vanilla biome tags.
+
+Should be empty if using `biomeId` instead.
+
+### `mobId`
+
+Specify the fully-qualified mob identifier.
+
+## Examples
+
+_If removing from a specific biome:_
+```
+{
+     "biomeId": "minecraft:plains",
+     "biomeTag": "",
+     "mobId": "minecraft:pig"
+}
+```
+
+_If removing from a set of biomes specified by tag:_
+```
+{
+     "biomeId": "",
+     "biomeTag": "minecraft:is_overworld",
+     "mobId": "minecraft:pig"
+}
+```
