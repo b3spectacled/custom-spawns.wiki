@@ -12,7 +12,7 @@ Should be empty if using `biomeTag` instead.
 
 Specify the fully-qualifed biome tag identifier. See [here](https://minecraft.fandom.com/wiki/Tag#Biomes) for a list of vanilla biome tags.
 
-Should be empty if using `biomeId` instead.
+Should be empty if using `biomeId` instead. See [here](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) for a list of vanilla entity ids.
 
 ### `mobId`
 
