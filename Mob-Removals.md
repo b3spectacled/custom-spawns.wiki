@@ -16,7 +16,7 @@ Should be empty if using `biomeId` instead.
 
 ### `mobId`
 
-Specify the fully-qualified mob identifier.
+Specify the fully-qualified mob identifier.  See [here](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) for a list of vanilla entity ids.
 
 ## Examples
 
