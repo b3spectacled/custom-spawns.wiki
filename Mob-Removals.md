@@ -24,7 +24,7 @@ Specify the fully-qualified mob identifier.  See [here](https://minecraft.fandom
 
 **Examples:** `minecraft:pig`, `minecraft:zombie`
 
-## Examples
+## Config Examples
 
 _If removing from a specific biome:_
 ```
