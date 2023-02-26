@@ -16,11 +16,11 @@ Should be empty if using `biomeId` instead.
 
 ### `originalMobId`
 
-Specify the fully-qualified identifier of the original mob.
+Specify the fully-qualified identifier of the original mob.  See [here](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) for a list of vanilla entity ids.
 
 ### `replacementMobId`
 
-Specify the fully-qualified identifier of the replacement mob.
+Specify the fully-qualified identifier of the replacement mob.  See [here](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) for a list of vanilla entity ids.
 
 ### `replacementSpawnGroup`
 
