@@ -8,19 +8,27 @@ Specify the fully-qualifed biome identifier. See [here](https://minecraft.fandom
 
 Should be empty if using `biomeTag` instead.
 
+**Examples:** `minecraft:forest`, `byg:rose_fields`## 
+
 ### `biomeTag`
 
 Specify the fully-qualifed biome tag identifier. See [here](https://minecraft.fandom.com/wiki/Tag#Biomes) for a list of vanilla biome tags.
 
 Should be empty if using `biomeId` instead.
 
+**Examples:** `minecraft:is_overworld`, `c:aquatic`
+
 ### `originalMobId`
 
 Specify the fully-qualified identifier of the original mob.  See [here](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) for a list of vanilla entity ids.
 
+**Examples:** `minecraft:pig`, `minecraft:zombie`
+
 ### `replacementMobId`
 
 Specify the fully-qualified identifier of the replacement mob.  See [here](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) for a list of vanilla entity ids.
+
+**Examples:** `minecraft:pig`, `minecraft:zombie`
 
 ### `replacementSpawnGroup`
 
