@@ -14,50 +14,56 @@ Specify the fully-qualifed biome tag identifier. See [here](https://minecraft.fa
 
 Should be empty if using `biomeId` instead.
 
-### `mobId`
+### `originalMobId`
 
-Specify the fully-qualified mob identifier.
+Specify the fully-qualified identifier of the original mob.
 
-### `spawnGroup`
+### `replacementMobId`
 
-Specify the spawn category for the mob to be placed in. See [Mob Categories](https://github.com/b3spectacled/custom-spawns/wiki/Mob-Categories) for more info.
+Specify the fully-qualified identifier of the replacement mob.
 
-### `weight`
+### `replacementSpawnGroup`
 
-Specify the spawn likelihood. Larger weights mean increased likelihood of spawning this mob instead of another one in the same category.
+Specify the spawn category for the replacement mob to be placed in. See [Mob Categories](https://github.com/b3spectacled/custom-spawns/wiki/Mob-Categories) for more info.
 
-### `minCount`
+### `replacementWeight`
 
-Specify the minimum mob group size.
+Specify the spawn likelihood of the replacement mob. Larger weights mean increased likelihood of spawning this mob instead of another one in the same category.
 
-### `maxCount`
+### `replacementMinCount`
 
-Specify the maximum mob group size.
+Specify the minimum replacement mob group size.
+
+### `replacementMaxCount`
+
+Specify the maximum replacement mob group size.
 
 ## Examples
 
-_If adding to a specific biome:_
+_If replacing a mob in a specific biome:_
 ```
 {
      "biomeId": "minecraft:plains",
      "biomeTag": "",
-     "mobId": "minecraft:pig",
-     "spawnGroup": "CREATURE",
-     "weight": 10,
-     "minCount": 4,
-     "maxCount": 4
+     "originalMobId": "minecraft:pig",
+     "replacementMobId": "minecraft:frog",
+     "replacementSpawnGroup": "CREATURE",
+     "replacementWeight": 10,
+     "replacementMinCount": 4,
+     "replacementMaxCount": 4
 }
 ```
 
-_If adding to a set of biomes specified by tag:_
+_If replacing a mob in a set of biomes specified by tag:_
 ```
 {
      "biomeId": "",
      "biomeTag": "minecraft:is_overworld",
-     "mobId": "minecraft:pig",
-     "spawnGroup": "CREATURE",
-     "weight": 10,
-     "minCount": 4,
-     "maxCount": 4
+     "originalMobId": "minecraft:pig",
+     "replacementMobId": "minecraft:frog",
+     "replacementSpawnGroup": "CREATURE",
+     "replacementWeight": 10,
+     "replacementMinCount": 4,
+     "replacementMaxCount": 4
 }
 ```
