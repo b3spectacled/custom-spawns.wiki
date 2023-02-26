@@ -1,4 +1,4 @@
-Options specifying the rules for adding a new mob to a biome or set of biomes via tags.
+Options specifying the rules for replacing a mob with another mob in a biome or set of biomes via tags.
 
 ## Options
 
