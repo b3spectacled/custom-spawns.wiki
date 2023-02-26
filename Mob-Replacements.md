@@ -8,7 +8,7 @@ Specify the fully-qualifed biome identifier. See [here](https://minecraft.fandom
 
 Should be empty if using `biomeTag` instead.
 
-**Examples:** `minecraft:forest`, `byg:rose_fields`## 
+**Examples:** `minecraft:forest`, `byg:rose_fields`
 
 ### `biomeTag`
 
