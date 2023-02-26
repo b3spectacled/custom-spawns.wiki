@@ -40,7 +40,7 @@ Specify the minimum mob group size.
 
 Specify the maximum mob group size.
 
-## Examples
+## Config Examples
 
 _If adding to a specific biome:_
 ```
