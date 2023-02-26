@@ -46,7 +46,7 @@ Specify the minimum replacement mob group size.
 
 Specify the maximum replacement mob group size.
 
-## Examples
+## Config Examples
 
 _If replacing a mob in a specific biome:_
 ```
