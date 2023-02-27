@@ -4,29 +4,37 @@ Options specifying the rules for replacing a mob with another mob in a biome or 
 
 ### `biomeId`
 
-Specify the fully-qualifed biome identifier. See [here](https://minecraft.fandom.com/wiki/Biome/ID) for a list of vanilla biome ids.
+Specify the namespaced biome identifier. See [here](https://minecraft.fandom.com/wiki/Biome/ID) for a list of vanilla biome ids.
 
 Should be empty if using `biomeTag` instead.
+
+**Format:** `namespace:id`
 
 **Examples:** `minecraft:forest`, `byg:rose_fields`
 
 ### `biomeTag`
 
-Specify the fully-qualifed biome tag identifier. See [here](https://minecraft.fandom.com/wiki/Tag#Biomes) for a list of vanilla biome tags.
+Specify the namespaced biome tag identifier. See [here](https://minecraft.fandom.com/wiki/Tag#Biomes) for a list of vanilla biome tags.
 
 Should be empty if using `biomeId` instead.
+
+**Format:** `namespace:id`
 
 **Examples:** `minecraft:is_overworld`, `c:aquatic`
 
 ### `originalMobId`
 
-Specify the fully-qualified identifier of the original mob.  See [here](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) for a list of vanilla entity ids.
+Specify the namespaced identifier of the original mob.  See [here](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) for a list of vanilla entity ids.
+
+**Format:** `namespace:id`
 
 **Examples:** `minecraft:pig`, `minecraft:zombie`
 
 ### `replacementMobId`
 
-Specify the fully-qualified identifier of the replacement mob.  See [here](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) for a list of vanilla entity ids.
+Specify the namespaced identifier of the replacement mob.  See [here](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) for a list of vanilla entity ids.
+
+**Format:** `namespace:id`
 
 **Examples:** `minecraft:pig`, `minecraft:zombie`
 
