@@ -4,23 +4,29 @@ Options specifying the rules for adding a new mob to a biome or set of biomes vi
 
 ### `biomeId`
 
-Specify the fully-qualifed biome identifier. See [here](https://minecraft.fandom.com/wiki/Biome/ID) for a list of vanilla biome ids.
+Specify the namespaced biome identifier. See [here](https://minecraft.fandom.com/wiki/Biome/ID) for a list of vanilla biome ids.
 
 Should be empty if using `biomeTag` instead.
+
+**Format:** `namespace:id`
 
 **Examples:** `minecraft:forest`, `byg:rose_fields`
 
 ### `biomeTag`
 
-Specify the fully-qualifed biome tag identifier. See [here](https://minecraft.fandom.com/wiki/Tag#Biomes) for a list of vanilla biome tags.
+Specify the namespaced biome tag identifier. See [here](https://minecraft.fandom.com/wiki/Tag#Biomes) for a list of vanilla biome tags.
 
 Should be empty if using `biomeId` instead.
+
+**Format:** `namespace:id`
 
 **Examples:** `minecraft:is_overworld`, `c:aquatic`
 
 ### `mobId`
 
-Specify the fully-qualified mob identifier. See [here](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) for a list of vanilla entity ids.
+Specify the namespaced mob identifier. See [here](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) for a list of vanilla entity ids.
+
+**Format:** `namespace:id`
 
 **Examples:** `minecraft:pig`, `minecraft:zombie`
 
